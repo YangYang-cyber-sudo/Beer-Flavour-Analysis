@@ -1,0 +1,25 @@
+{
+  "llm": {
+    "provider": "offline",
+    "ollama": {
+      "base_url": "http://localhost:11434",
+      "model": "qwen2.5:7b"
+    },
+    "deepseek": {
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat"
+    }
+  },
+  "analysis": {
+    "default_data": "data/FINAL_DATASET.csv",
+    "cv_folds": 5,
+    "top_k_features": 15,
+    "models": [
+      "RandomForest",
+      "ExtraTrees",
+      "ElasticNet",
+      "Ridge",
+      "XGBoost"
+    ]
+  }
+}
